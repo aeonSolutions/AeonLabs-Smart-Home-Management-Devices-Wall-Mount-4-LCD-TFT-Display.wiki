@@ -13,10 +13,12 @@ In the folder CNC is the files for the fabrication of a wall-mounting housing ma
 </p>
 
 
-### List of materials, tools, and machinery
+### List of tools and machinery
 
 - [CNC Machine 3018 Pro](https://s.click.aliexpress.com/e/_Dmcf9Yz)
 - [CNC Milling Cutter 3.175mm](https://s.click.aliexpress.com/e/_DEChwOV)
 - [Tungsten Carbide Alloy End Mill](https://s.click.aliexpress.com/e/_DEChwOV)
 
+### List of materials
 - [Glossy Black Acrylic Sheet Board](https://s.click.aliexpress.com/e/_DkoO3xT)
+- [Transparent Black Acrylic board](https://s.click.aliexpress.com/e/_DenNqzT)
