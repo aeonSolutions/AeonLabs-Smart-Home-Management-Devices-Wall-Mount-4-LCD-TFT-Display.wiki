@@ -22,3 +22,5 @@ In the folder CNC is the files for the fabrication of a wall-mounting housing ma
 ### List of materials
 - [Glossy Black Acrylic Sheet Board](https://s.click.aliexpress.com/e/_DkoO3xT)
 - [Transparent Black Acrylic board](https://s.click.aliexpress.com/e/_DenNqzT)
+- [Carbon Fiber Sheet plate](https://s.click.aliexpress.com/e/_De1CuRJ)
+- [Alumminium Plate](https://s.click.aliexpress.com/e/_DD2q1VP)
