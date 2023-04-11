@@ -12,6 +12,7 @@ In the folder CNC is the files for the fabrication of a wall-mounting housing ma
    <img src="https://github.com/aeonSolutions/AeonLabs-Smart-Home-Management-Devices-Wall-Mount-4-LCD-TFT-Display/raw/main/Designs/CNC_wall_mount_acrylic.jpg" width=450>
 </p>
 
+<br>
 
 ### List of tools and machinery
 
