@@ -1,4 +1,4 @@
-# Wall Mount 4" LCD TFT Display for Home Management
+### Wall Mount 4" LCD TFT Display for Home Management
 
 - [Fabrication of the Wall Mount]()
 - [Installation on old Junction Boxes]()
