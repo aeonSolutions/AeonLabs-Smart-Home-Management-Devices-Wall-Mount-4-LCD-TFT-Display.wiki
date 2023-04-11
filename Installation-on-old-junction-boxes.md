@@ -20,6 +20,6 @@
 <br>
 
 <p align="center">
-  <img src="https://github.com/aeonSolutions/AeonLabs-Smart-Home-Management-Devices-Wall-Mount-4-LCD-TFT-Display/blob/main/Designs/wall_mount_with_attachments.jpg" width=450>
+  <img src="https://github.com/aeonSolutions/AeonLabs-Smart-Home-Management-Devices-Wall-Mount-4-LCD-TFT-Display/blob/main/Designs/wall_mount_and_oem_junction_box.jpg" width=450>
 
 </p>
