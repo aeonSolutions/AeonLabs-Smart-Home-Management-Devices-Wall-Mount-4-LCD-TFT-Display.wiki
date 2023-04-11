@@ -1,10 +1,10 @@
 ## Fabrication of a Glossy Black Acrylic wall mount
 
-For this wiki, I utilized a Glossy Black Acrylic Sheet Board sold on AliExpress [here](https://s.click.aliexpress.com/e/_DkoO3xT). And a CNC 3018 Pro sold [here](https://s.click.aliexpress.com/e/_Dmcf9Yz).
+For this wiki, I utilized a Glossy Black Acrylic Sheet Board sold on AliExpress [here](https://s.click.aliexpress.com/e/_DkoO3xT). And a CNC 3018 Pro sold [here](https://s.click.aliexpress.com/e/_Dmcf9Yz). One will need to buy the 8mm thick acrylic board. And the 3.175mm CNC Milling Cutter sold [here](https://s.click.aliexpress.com/e/_DEChwOV)
 
-One will need to buy the 8mm thick acrylic board. 
+To run the CNC machine is required software tools able to load .cn files and run the fabrication job on the CNC. To convert Gerber files into .cn files one can use the open-source [Flat CAM](http://flatcam.org) software and to run the fabrication of the wall mount, also open source, the [Candle](https://github.com/Denvi/Candle) software. 
 
-In the folder CNC is the files for the fabrication of a wall-mounting housing made to fit a 4"TFT LCD display, and compatible with existing wall-mounted junction boxes. For instance the OEM B45V4 and B65V4 boxes.
+In the folder CNC of this repository is the files for the fabrication of a wall-mounting housing. 
 
 <br>
 
